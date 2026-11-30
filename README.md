@@ -449,5 +449,13 @@ d4   = (数字根(C) + T) mod 10      // 尾校验
 > [17] ChaseDream. 标准中文电码查询[CP/OL]. (2009-06-08)[2026-09-11]. https://apps.chasedream.com/chinese-commercial-code/.
 
 > [18] 九灵子. 我与 DeepSeek 关于国学与密码学的探讨[EB/OL]. (2026-05-23)[2026-09-11]. https://chat.deepseek.com/share/3vweifoxajhbaz9jzx.
----
 
+> [19] 李绅,张祎昀,胡韧奋.古汉语历时词义语料库的构建与应用研究[J].中文信息学报,2026,40(04):61-69. https://corpus.shenshen.wiki/
+
+> [20] 舒蕾,郭懿鸾,王慧萍,张学涛,胡韧奋. 古汉语词义标注语料库的构建及应用研究[J]. 中文信息学报, 2022, 36 (05). https://github.com/iris2hu/ancient_chinese_sense_annotation
+
+> [21] [古汉语通假字资源库的构建及应用研究(The Construction and Application of an Ancient Chinese Language Resource on Tongjiazi)](https://aclanthology.org/2023.ccl-1.47) (Wang et al., CCL 2023)  https://github.com/frederick-wang/tongjiazi-resources
+
+> [22] 乾嘉学派学术传承网络（Qianjia School Academic Transmission Literature Network）（https://github.com/jiulingzi3257/Qianjia-School-Academic-Transmission-Literature-Network）
+---
+镜像仓库：https://github.com/jiulingzi3257/chinese-commercial-code-phonological-extension
